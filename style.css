@@ -1,8 +1,8 @@
 /* Hira Rashid portfolio
    1 Themes  2 Base  3 Header  4 Page tops  5 Sections and cards  6 Page details  7 Form  8 Footer  9 Small screens */
 
-@font-face{font-family:"Urbanist";src:url(../fonts/urbanist.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Figtree";src:url(../fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Urbanist";src:url(urbanist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Figtree";src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
 
 /* 1 Themes: pick one in <html data-theme="..."> */
 :root{--on:#fff;--link:var(--main)}

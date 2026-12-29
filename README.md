@@ -3,15 +3,15 @@
 Personal career portfolio for the Web Technologies course. HTML, CSS and plain JavaScript, with no build step.
 
 ## Run it
-1. Right-click the ZIP and choose **Extract All**. Do not open the site from inside the ZIP, because the other pages will not be found.
-2. Open `index.html` in the extracted folder.
+1. Download the files into one folder.
+2. Open `index.html` in a browser.
 
 ## Edit it
-- **Photo:** `images/hira.jpg`, a square picture shown as a circle on Home and About.
-- **Colours:** change `data-theme="plum"` at the top of each page to `orange`, `navy`, `sky`, `sage`, `aqua`, `lavender`, `mint` or `coral`, or edit the colours in `css/style.css`.
-- **LinkedIn, GitHub and email:** write them once in `LINKS` at the top of `js/main.js`. Every button on the site uses them.
-- **New project:** copy an `<article class="card project">` in `projects.html` and a page in `projects/`.
-- **Resume:** edit `assets/resume.html`, open it in Chrome, then Print > Save as PDF as `assets/hira-rashid-resume.pdf`.
+- **Photo:** `hira.jpg`, a square picture shown as a circle on Home and About.
+- **Colours:** change `data-theme="plum"` at the top of each page to `orange`, `navy`, `sky`, `sage`, `aqua`, `lavender`, `mint` or `coral`, or edit the colours in `style.css`.
+- **LinkedIn, GitHub and email:** write them once in `LINKS` at the top of `main.js`. Every button on the site uses them.
+- **New project:** copy an `<article class="card project">` in `projects.html` and copy one of the case study pages.
+- **Resume:** replace `hira-rashid-resume.pdf` and `resume.jpg` with a new version.
 
 ## Publish with GitHub Pages
 Push the files to a repository, then Settings > Pages > Deploy from a branch > `main` and `/ (root)`.
